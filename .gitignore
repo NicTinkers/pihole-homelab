@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Homelab additions ---
+
+# Secrets
+*.key
+*.pem
+secrets/
+credentials.json
+wifi*.conf
+
+# KiCad (keep .kicad_pro, .kicad_sch, .kicad_pcb)
+*-backups/
+*.bak
+*-bak
+*.kicad_prl
+_autosave-*
+fp-info-cache
+*-cache.lib
+*-rescue.lib
+
+# Homelab data and backups
+*.db
+*.sqlite
+backups/
+*.img
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
